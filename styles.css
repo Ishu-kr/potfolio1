@@ -88,6 +88,11 @@ a:focus {
   border: 1px solid rgba(255, 255, 255, 0.1);
   color: var(--text-primary);
   transition: background 0.3s ease, color 0.3s ease, transform 0.3s ease;
+  font-size: 1rem;
+}
+
+.nav-icons a i {
+  line-height: 1;
 }
 
 .nav-icons a:hover,
