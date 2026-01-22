@@ -509,7 +509,10 @@ main {
 .quote-card {
   margin: 0 auto;
   max-width: 600px;
-  background: var(--bg-elevated);
+  border-radius: 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
   border-radius: 24px;
   padding: 2.5rem;
   border: 1px solid rgba(255, 255, 255, 0.05);
@@ -523,6 +526,15 @@ main {
   font-weight: 500;
 }
 
+.project-link {
+  color: inherit;
+  transition: color 0.3s ease;
+}
+
+.project-link:hover,
+.project-link:focus {
+  color: var(--accent);
+}
 .quote-card cite {
   color: var(--text-muted);
   font-style: normal;
