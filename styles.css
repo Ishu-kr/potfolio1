@@ -77,23 +77,22 @@ a:focus {
   gap: 0.75rem;
 }
 
-.nav-icons .icon {
-  width: 36px;
-  height: 36px;
+.icon {
+  width: 40px;
+  height: 40px;
   border-radius: 50%;
   display: inline-flex;
   align-items: center;
   justify-content: center;
   background: rgba(255, 255, 255, 0.05);
   border: 1px solid rgba(255, 255, 255, 0.1);
-  color: var(--text-primary);
-  transition: background 0.3s ease, color 0.3s ease, transform 0.3s ease;
+  transition: background 0.3s ease, transform 0.3s ease;
 }
 
-.nav-icons .icon::after {
+.icon::after {
   content: "";
-  width: 18px;
-  height: 18px;
+  width: 20px;
+  height: 20px;
   display: block;
   background-repeat: no-repeat;
   background-position: center;
@@ -124,10 +123,9 @@ a:focus {
   border: 0;
 }
 
-.nav-icons .icon:hover,
-.nav-icons .icon:focus {
+.icon:hover,
+.icon:focus {
   background: var(--accent);
-  color: #05111a;
   transform: translateY(-2px);
 }
 
@@ -320,26 +318,10 @@ main {
 .social-links {
   display: flex;
   gap: 1rem;
-  font-size: 1.15rem;
 }
 
-.social-links a {
-  width: 40px;
-  height: 40px;
-  border-radius: 50%;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  background: rgba(255, 255, 255, 0.05);
-  border: 1px solid rgba(255, 255, 255, 0.1);
+.social-links .icon {
   transition: background 0.3s ease, transform 0.3s ease;
-}
-
-.social-links a:hover,
-.social-links a:focus {
-  background: var(--accent);
-  color: #05111a;
-  transform: translateY(-3px);
 }
 
 .about {
