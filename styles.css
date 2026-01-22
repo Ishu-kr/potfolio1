@@ -101,15 +101,15 @@ a:focus {
 }
 
 .icon-github::after {
-  background-image: url("github.png");
+  background-image: url("assets/github.png");
 }
 
 .icon-linkedin::after {
-  background-image: url("https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg");
+  background-image: url("assets/linkedin.png");
 }
 
 .icon-gmail::after {
-  background-image: url("https://upload.wikimedia.org/wikipedia/commons/4/4e/Gmail_Icon.svg");
+  background-image: url("assets/gmail.png");
 }
 
 .sr-only {
