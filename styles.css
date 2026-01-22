@@ -101,7 +101,7 @@ a:focus {
 }
 
 .icon-github::after {
-  background-image: url("https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg");
+  background-image: url("github.png");
 }
 
 .icon-linkedin::after {
