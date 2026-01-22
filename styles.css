@@ -405,6 +405,9 @@ main {
   padding: 2rem;
   border: 1px solid rgba(255, 255, 255, 0.06);
   box-shadow: var(--shadow-soft);
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
 }
 
 .timeline-item {
@@ -415,6 +418,10 @@ main {
 
 .timeline-item:last-child {
   margin-bottom: 0;
+}
+
+.resume-download {
+  align-self: flex-start;
 }
 
 .timeline-dot {
