@@ -3,354 +3,462 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Ishu Saini | AI & Data Science Portfolio</title>
-    <meta
-      name="description"
-      content="Portfolio of Ishu Saini, B.Tech Computer Science Engineering (AI & Data Science) student passionate about intelligent systems and data-driven solutions."
-    />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
-      rel="stylesheet"
-    />
-    <link
-      rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
-      integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIppcCFuyJo1Oz2O8V5Y1X4YhYME2YB/w+3Kf0xwXWRA=="
-      crossorigin="anonymous"
-      referrerpolicy="no-referrer"
-    />
+    <title>Ishu Kumar, AI/ML engineer</title>
+    <meta name="description" content="Portfolio of Ishu Kumar, an AI/ML engineer from Jind, Haryana. A voice assistant that runs a PC, sign language turned into speech, typing in the air, and more." />
+    <link rel="canonical" href="https://potfolio1-nu.vercel.app/" />
+    <link rel="icon" href="assets/img/icon.svg" type="image/svg+xml" />
+    <meta name="theme-color" content="#0b0b0d" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Ishu Kumar, AI/ML engineer" />
+    <meta property="og:description" content="I teach computers to read hands, voices and faces. Six projects, my experience, and a bot you can ask about me." />
+    <meta property="og:url" content="https://potfolio1-nu.vercel.app/" />
+    <meta property="og:image" content="https://potfolio1-nu.vercel.app/assets/img/share.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preload" href="assets/fonts/AnekLatin.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="stylesheet" href="styles.css" />
+    <script type="application/ld+json">
+      { "@context": "https://schema.org", "@type": "Person", "name": "Ishu Kumar", "alternateName": "Ishu Saini", "jobTitle": "AI/ML Engineer",
+        "url": "https://potfolio1-nu.vercel.app/", "email": "mailto:iamishusaini@gmail.com",
+        "address": { "@type": "PostalAddress", "addressLocality": "Jind", "addressRegion": "Haryana", "addressCountry": "IN" },
+        "sameAs": ["https://www.linkedin.com/in/ishu-saini-b11928363/", "https://github.com/Ishu-kr"] }
+    </script>
+    <script>document.documentElement.classList.add('js');</script>
   </head>
   <body>
-    <header class="site-header">
-      <nav class="nav">
-        <a class="brand" href="#home">Ishu Saini</a>
-        <button class="nav-toggle" aria-label="Toggle menu">
-          <span></span>
-          <span></span>
-          <span></span>
-        </button>
-        <ul class="nav-links">
-          <li><a href="#home">Home</a></li>
-          <li><a href="#about">About</a></li>
-          <li><a href="#skills">Skills</a></li>
-          <li><a href="#projects">Projects</a></li>
-          <li><a href="#resume">Resume</a></li>
-          <li><a href="#contact">Contact</a></li>
-        </ul>
-        <div class="nav-icons" aria-label="Quick links">
-          <a class="icon icon-github" href="https://github.com/Ishu-kr" target="_blank" rel="noreferrer">
-            <span class="sr-only">GitHub</span>
-          </a>
-          <a class="icon icon-linkedin" href="https://www.linkedin.com/in/ishu-saini-b11928363/" target="_blank" rel="noreferrer">
-            <span class="sr-only">LinkedIn</span>
-          </a>
-          <a class="icon icon-gmail" href="mailto:your-iamishusaini@gmail.com">
-            <span class="sr-only">Email</span>
-          </a>
-        </div>
+    <a class="skip" href="#main">Skip to content</a>
+    <canvas id="stage" aria-hidden="true"></canvas>
+
+    <header class="top" id="top">
+      <a class="brand" href="#home">Ishu Kumar</a>
+      <button class="menu-button" id="menu-button" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+      <nav class="menu" id="menu" aria-label="Main">
+        <a href="#work">Work</a>
+        <a href="#experience">Experience</a>
+        <a href="#skills">Skills</a>
+        <a href="#resume">Resume</a>
+        <a href="#contact">Contact</a>
       </nav>
     </header>
 
-    <main>
-      <section id="home" class="hero">
-        <div class="hero-overlay"></div>
-        <div class="hero-content">
-          <p class="hero-intro">👋 Hello, I’m</p>
-          <h1 class="hero-title">Ishu Saini</h1>
-          <p class="hero-subtitle">
-            B.Tech Computer Science Engineering (Artificial Intelligence &amp; Data Science)
-          </p>
-          <p class="hero-description">
-            Motivated engineering student focused on building intelligent, data-driven systems through machine learning, computer vision, and scalable software.
-          </p>
-          <div class="hero-actions">
-            <a class="btn primary" href="#projects">View Portfolio</a>
-            <a
-              class="btn secondary"
-              href="https://drive.google.com/file/d/1hTtouiZGopwVMu9b9WQ0GcgZJLWZLrm5/view?usp=sharing"
-              target="_blank"
-              rel="noreferrer"
-            >
-              View Resume
-            </a>
-          </div>
-          <div class="social-links" aria-label="Social media">
-            <a class="icon icon-github" href="https://github.com/Ishu-kr" target="_blank" rel="noreferrer">
-              <span class="sr-only">GitHub</span>
-            </a>
-            <a class="icon icon-linkedin" href="https://www.linkedin.com/in/ishu-saini-b11928363/" target="_blank" rel="noreferrer">
-              <span class="sr-only">LinkedIn</span>
-            </a>
-            <a class="icon icon-gmail" href="mailto:your-iamishusaini@gmail.com">
-              <span class="sr-only">Email</span>
-            </a>
-          </div>
-        </div>
-      </section>
-
-      <section id="about" class="section about">
-        <div class="section-heading">
-          <h2>About Me</h2>
-          <span class="divider"></span>
-        </div>
-        <div class="about-grid">
-          <div class="about-text">
-            <p>
-              I am currently pursuing B.Tech in Computer Science Engineering (AI &amp; Data Science). My academic journey and hands-on projects have built a solid foundation in machine learning, data science, and Python-based development.
-            </p>
-            <p>
-              I enjoy transforming complex problems into practical AI applications using machine learning, data analysis, and software development. I focus on applying AI to solve real-world problems, computer vision and intelligent automation, and building scalable, meaningful tech products.
-            </p>
-            <p>
-              I believe in continuous learning, clean coding practices, and converting ideas into impactful solutions.
-            </p>
-          </div>
-          <div class="about-highlight">
-            <div class="info-block">
-              <h3>Focus Areas</h3>
-              <ul>
-                <li>Applying AI to solve real-world problems</li>
-                <li>Computer Vision &amp; Intelligent Automation</li>
-                <li>Scalable, meaningful tech products</li>
-              </ul>
-            </div>
-            <div class="info-block">
-              <h3>Currently Based In</h3>
-              <p>India</p>
+    <main id="main">
+      <!-- ============ Opening ============ -->
+      <section class="hero" id="home" data-scene="hero">
+        <div class="slot"></div>
+        <h1 class="name">
+          <span class="sr">Ishu Kumar, AI/ML engineer</span>
+          <span class="letters" id="letters" aria-hidden="true"><b data-l="I">I</b><b data-l="S">S</b><i></i><b data-l="H">H</b><b data-l="U">U</b></span>
+        </h1>
+        <div class="hero-foot">
+          <div>
+            <p class="lead">I teach computers to read hands, voices and faces.</p>
+            <p class="who">AI/ML engineer from Jind, Haryana. SDE intern at PIET.</p>
+            <div class="row">
+              <a class="btn solid" href="#work" data-magnet><span>See my work</span></a>
+              <button class="btn" type="button" data-camera data-magnet><span>Use your own hand</span></button>
             </div>
           </div>
+          <p class="note" id="hero-note">The hand spells my name in sign language (ASL). A small classifier in this page reads its 21 points, and each letter gets heavier as it gets surer.</p>
         </div>
       </section>
 
-      <section id="skills" class="section skills">
-        <div class="section-heading">
-          <h2>Skills</h2>
-          <span class="divider"></span>
+      <!-- ============ Statement ============ -->
+      <section class="about" id="about" data-scene="dust">
+        <p class="big" id="big"><span>I’m an AI/ML engineer who likes taking an idea from a rough prototype to an app people can use. A voice assistant that runs a PC. A tool that turns hand gestures into speech. I work across machine learning, computer vision, generative AI and multi-agent systems.</span></p>
+      </section>
+
+      <!-- ============ Work list ============ -->
+      <section class="list" id="work" data-scene="list">
+        <h2 data-lines>Selected work</h2>
+        <ol class="rows" id="rows">
+          <li><a href="#robo" data-preview="orb"><strong>ROBO</strong><span>Voice assistant that runs a PC</span></a></li>
+          <li><a href="#gta-piet" data-preview="city"><strong>GTA PIET</strong><span>Open-world game of my campus</span></a></li>
+          <li><a href="#gesture-to-voice" data-preview="hand"><strong>Gesture to Voice</strong><span>Hand signs turned into speech</span></a></li>
+          <li><a href="#swastik-care" data-preview="device"><strong>Swastik Care</strong><span>Website for a healthcare clinic</span></a></li>
+          <li><a href="#air-keyboard" data-preview="keys"><strong>Air Keyboard</strong><span>Typing without touching anything</span></a></li>
+          <li><a href="#interview-platform" data-preview="face"><strong>Interview Platform</strong><span>An AI that interviews you</span></a></li>
+        </ol>
+      </section>
+
+      <!-- ============ ROBO ============ -->
+      <article class="work" id="robo" data-scene="robo">
+        <div class="slot"></div>
+        <div class="copy">
+          <h2 data-lines>ROBO</h2>
+          <p class="lead" data-lines>A desktop voice assistant that controls the PC in English, Hindi and Hinglish.</p>
+          <ul>
+            <li>Has 40+ tools it can use on the computer.</li>
+            <li>Wakes up offline when it hears “hey robo”.</li>
+            <li>Several agents share the work: Gemini does the thinking, and a local Ollama model is the backup.</li>
+          </ul>
+          <div class="try">
+            <p class="try-title">Follow a request through it</p>
+            <ol class="route" id="route">
+              <li><b>Vosk</b><small>wake word</small></li>
+              <li class="either"><b>Gemini</b><b>Ollama</b><small>thinking</small></li>
+              <li><b>40+ tools</b><small>action</small></li>
+              <li><b>Kokoro</b><small>voice</small></li>
+            </ol>
+            <p class="out" id="robo-out" aria-live="polite">Pick a sample command. This simulates the route a request takes.</p>
+            <div class="row" id="robo-say">
+              <button class="btn small" type="button" data-say="0"><span>Open the browser</span></button>
+              <button class="btn small" type="button" data-say="1"><span>Volume kam karo</span></button>
+              <button class="btn small hi" type="button" data-say="2" lang="hi"><span>ब्राउज़र खोलो</span></button>
+            </div>
+            <label class="switch"><input type="checkbox" id="robo-offline" /><span></span>Cut off Gemini</label>
+          </div>
+          <p class="tech">Electron, Node.js, JavaScript, Three.js, Gemini API, Ollama, Vosk, Kokoro TTS</p>
         </div>
-        <div class="skills-grid">
-          <article class="skill-card">
-            <h3>Programming</h3>
-            <ul>
-              <li>Python</li>
-              <li>C / C++</li>
-              <li>SQL</li>
-              <li>HTML &amp; CSS</li>
-            </ul>
-          </article>
-          <article class="skill-card">
-            <h3>AI &amp; Data Science</h3>
-            <ul>
-              <li>Machine Learning Algorithms</li>
-              <li>Data Analysis &amp; Visualization</li>
-              <li>Regression &amp; Classification Models</li>
-              <li>Neural Networks (Basic)</li>
-              <li>Computer Vision (Introductory)</li>
-            </ul>
-          </article>
-          <article class="skill-card">
-            <h3>Libraries &amp; Frameworks</h3>
-            <ul>
-              <li>NumPy, Pandas, Matplotlib</li>
-              <li>Scikit-learn</li>
-              <li>OpenCV</li>
-              <li>TensorFlow (Basic)</li>
-            </ul>
-          </article>
-          <article class="skill-card">
-            <h3>Tools &amp; Platforms</h3>
-            <ul>
-              <li>VS Code</li>
-              <li>Git &amp; GitHub</li>
-              <li>Jupyter Notebook</li>
-              <li>Unity (ML-Agents)</li>
-              <li>Blender (Basic)</li>
-            </ul>
-          </article>
+      </article>
+
+      <!-- ============ GTA PIET ============ -->
+      <article class="work" id="gta-piet" data-scene="gta">
+        <div class="slot" id="slot-gta">
+          <div class="pad" id="pad" hidden>
+            <button type="button" data-pad="left" aria-label="Turn left"></button>
+            <button type="button" data-pad="up" aria-label="Drive forward"></button>
+            <button type="button" data-pad="down" aria-label="Reverse"></button>
+            <button type="button" data-pad="right" aria-label="Turn right"></button>
+          </div>
+        </div>
+        <div class="copy">
+          <h2 data-lines>GTA PIET</h2>
+          <p class="lead" data-lines>A third-person open-world game set on my college campus.</p>
+          <ul>
+            <li>Drivable cars and buses, NPC students and a day/night cycle.</li>
+            <li>Five playable sports, a fight system and mini-games.</li>
+            <li>Touch controls, with a build for Android.</li>
+          </ul>
+          <div class="try">
+            <p class="try-title">Take the college bus for a drive</p>
+            <div class="row">
+              <button class="btn small" type="button" id="drive" aria-pressed="false"><span>Drive the bus</span></button>
+              <button class="btn small" type="button" id="night" aria-pressed="false"><span>Switch to night</span></button>
+            </div>
+            <p class="out" id="drive-out">A scan-style model made for this page. The real game runs in Unity.</p>
+          </div>
+          <p class="tech">Unity 6, C#, Universal Render Pipeline (URP), Input System, Python, Android (APK build)</p>
+        </div>
+      </article>
+
+      <!-- ============ Gesture to Voice ============ -->
+      <article class="work" id="gesture-to-voice" data-scene="gesture">
+        <div class="slot">
+          <p class="said" id="said"><span id="said-en">Hello</span><span id="said-hi" class="hi" lang="hi">नमस्ते</span></p>
+        </div>
+        <div class="copy">
+          <h2 data-lines>Gesture to Voice</h2>
+          <p class="lead" data-lines>Translating the unspoken: a web app that lets speech-impaired and hearing people talk to each other.</p>
+          <ul>
+            <li>Both people join the same room with a unique code.</li>
+            <li>The camera reads hand signs and turns them into text and voice.</li>
+            <li>The hearing person’s speech appears as text in real time.</li>
+            <li>The live app covers 50+ gestures and speaks 10 languages.</li>
+          </ul>
+          <div class="try">
+            <p class="try-title">Choose a sign, then hear it</p>
+            <div class="row" id="signs">
+              <button class="btn small" type="button" data-sign="open" aria-pressed="true"><span>Hello</span></button>
+              <button class="btn small" type="button" data-sign="thumbsUp" aria-pressed="false"><span>Yes</span></button>
+              <button class="btn small" type="button" data-sign="S" aria-pressed="false"><span>Stop</span></button>
+              <button class="btn small" type="button" data-sign="I" aria-pressed="false"><span>Wait</span></button>
+              <button class="btn small" type="button" data-sign="okay" aria-pressed="false"><span>Okay</span></button>
+              <button class="btn small" type="button" data-sign="love" aria-pressed="false"><span>I love you</span></button>
+            </div>
+            <div class="row">
+              <button class="btn small solid" type="button" data-speak="en"><span>Hear it in English</span></button>
+              <button class="btn small solid" type="button" data-speak="hi"><span>Hear it in Hindi</span></button>
+            </div>
+            <p class="out" id="speak-out" aria-live="polite"></p>
+          </div>
+          <p class="tech">MediaPipe, Firebase, Web Speech API, JavaScript</p>
+          <p class="links"><a href="https://signbridge-tawny.vercel.app/" target="_blank" rel="noopener">Open the live app</a><a href="https://github.com/Ishu-kr/signbridge" target="_blank" rel="noopener">Code on GitHub</a></p>
+        </div>
+      </article>
+
+      <!-- ============ Swastik Care ============ -->
+      <article class="work" id="swastik-care" data-scene="swastik">
+        <div class="slot"></div>
+        <div class="copy">
+          <h2 data-lines>Swastik Care</h2>
+          <p class="lead" data-lines>A responsive website for a healthcare clinic.</p>
+          <ul>
+            <li>A simple layout, so visitors find what they need quickly.</li>
+            <li>Doctors, lab tests and appointments in one place.</li>
+            <li>Works on phones as well as on desktop.</li>
+          </ul>
+          <div class="try">
+            <p class="try-title">See the site on</p>
+            <div class="row" id="devices">
+              <button class="btn small" type="button" data-device="desktop" aria-pressed="true"><span>Laptop</span></button>
+              <button class="btn small" type="button" data-device="phone" aria-pressed="false"><span>Phone</span></button>
+            </div>
+          </div>
+          <p class="tech">HTML, CSS, JavaScript</p>
+          <p class="links"><a href="https://swastikcare-three.vercel.app/" target="_blank" rel="noopener">Open the live site</a><a href="https://github.com/Ishu-kr/swastikcare" target="_blank" rel="noopener">Code on GitHub</a></p>
+        </div>
+      </article>
+
+      <!-- ============ Air Keyboard ============ -->
+      <article class="work" id="air-keyboard" data-scene="keys">
+        <div class="slot" id="slot-keys"></div>
+        <div class="copy">
+          <h2 data-lines>Air Keyboard</h2>
+          <p class="lead" data-lines>A virtual keyboard that lets you type in the air with real-time hand tracking.</p>
+          <ul>
+            <li>A finger pinch works as the key press.</li>
+            <li>No physical keyboard is needed, just a webcam.</li>
+            <li>It types into whichever app you have open.</li>
+          </ul>
+          <div class="try">
+            <label class="try-title" for="air-text">Type me a message on the floating keys</label>
+            <input id="air-text" type="text" maxlength="80" autocomplete="off" placeholder="hi ishu" />
+            <div class="row">
+              <a class="btn small solid" id="air-send" href="mailto:iamishusaini@gmail.com"><span>Email it to me</span></a>
+              <button class="btn small" type="button" data-camera><span>Pinch with your own hand</span></button>
+            </div>
+          </div>
+          <p class="tech">Python, OpenCV, MediaPipe, NumPy</p>
+          <p class="links"><a href="https://github.com/Ishu-kr/air-keyboard" target="_blank" rel="noopener">Code on GitHub</a></p>
+        </div>
+      </article>
+
+      <!-- ============ Interview Platform ============ -->
+      <article class="work" id="interview-platform" data-scene="face">
+        <div class="slot"></div>
+        <div class="copy">
+          <h2 data-lines>Interview Platform</h2>
+          <p class="lead" data-lines>An AI interviewer that asks follow-up questions by voice and scores your answers.</p>
+          <ul>
+            <li>Detects facial expressions live during the interview.</li>
+            <li>Ends with a scorecard of strengths and areas to improve.</li>
+          </ul>
+          <div class="try">
+            <p class="try-title">Change the expression</p>
+            <div class="row" id="faces">
+              <button class="btn small" type="button" data-face="neutral" aria-pressed="true"><span>Neutral</span></button>
+              <button class="btn small" type="button" data-face="happy" aria-pressed="false"><span>Happy</span></button>
+              <button class="btn small" type="button" data-face="surprised" aria-pressed="false"><span>Surprised</span></button>
+              <button class="btn small" type="button" data-face="sad" aria-pressed="false"><span>Sad</span></button>
+              <button class="btn small" type="button" data-face="angry" aria-pressed="false"><span>Angry</span></button>
+            </div>
+            <div class="talk" aria-live="polite">
+              <p id="talk-q">“Tell me about a project you built.”</p>
+              <div class="row" id="talk-a"></div>
+            </div>
+            <p class="out">A short scripted sample. The real app uses the Claude API.</p>
+          </div>
+          <p class="tech">React, JavaScript, Claude API, face-api.js, Web Speech API</p>
+        </div>
+      </article>
+
+      <!-- ============ 50,000 records ============ -->
+      <section class="records" id="records">
+        <div class="records-pin">
+          <div class="records-copy">
+            <h2>50,000 records look like this</h2>
+            <p>Every dot is one record. At LinkedOut I analyzed datasets larger than this with Python and SQL.</p>
+            <p class="phase" aria-hidden="true"><span class="on">Raw</span><span>Cleaned</span><span>Classified</span></p>
+          </div>
         </div>
       </section>
 
-      <section id="projects" class="section projects">
-        <div class="section-heading">
-          <h2>Featured Projects</h2>
-          <span class="divider"></span>
-        </div>
-        <div class="projects-grid">
-          <article class="project-card">
-            <div class="project-badge">AI for Social Good</div>
-            <h3>Gesture to Voice: Translating the Unspoken</h3>
-            <p>
-              AI-driven system that translates American Sign Language gestures into text and speech, offering sentence suggestions for improved interaction.
-            </p>
-            <ul>
-              <li>Technologies: Python, OpenCV, Machine Learning, Text-to-Speech</li>
-              <li>Focus: Computer Vision, Accessibility</li>
-            </ul>
-          </article>
-          <article class="project-card">
-            <div class="project-badge">Sustainability</div>
-            <h3>E-Waste Detection &amp; Management</h3>
-            <p>
-              Computer vision application that detects e-waste items, captures images, and streams data to a platform for recycling workflows.
-            </p>
-            <ul>
-              <li>Technologies: Python, Machine Learning, Computer Vision, Web Integration</li>
-              <li>Focus: Smart Recycling, AI Automation</li>
-            </ul>
-          </article>
-          <article class="project-card">
-            <div class="project-badge">Reinforcement Learning</div>
-            <h3>AI-Based Car Racing Simulation</h3>
-            <p>
-              Self-learning car racing environment using Unity ML-Agents where the AI agent learns to drive through reinforcement learning.
-            </p>
-            <ul>
-              <li>Technologies: Unity, C#, Python, ML-Agents</li>
-              <li>Focus: Game AI, Simulation</li>
-            </ul>
-          </article>
-          <article class="project-card">
-            <div class="project-badge">Web Design</div>
-            <h3>
-              <a class="project-link" href="https://swastikcare-three.vercel.app/" target="_blank" rel="noreferrer">
-                swastikcare.in
-              </a>
-            </h3>
-            <p>
-              Responsive healthcare platform designed with clean UI using HTML and CSS.
-            </p>
-            <ul>
-              <li>Technologies: HTML, CSS</li>
-              <li>Focus: UI Design, Responsive Web Development</li>
-            </ul>
-          </article>
-        </div>
-      </section>
+      <!-- ============ Light part: experience, skills, resume ============ -->
+      <div class="paper" id="paper">
+        <div class="curve" aria-hidden="true"></div>
+        <section class="jobs" id="experience">
+          <h2 data-lines>Where I’ve worked</h2>
+          <div class="months" id="months" aria-hidden="true">
+            <div class="bar" data-from="2025-07" data-to="2025-08"><span>RiyalVerse</span></div>
+            <div class="bar" data-from="2025-09" data-to="2026-02"><span>LinkedOut</span></div>
+            <div class="bar now" data-from="2026-06" data-to="now"><span>PIET</span></div>
+          </div>
 
-      <section id="resume" class="section resume">
-        <div class="section-heading">
-          <h2>Resume Snapshot</h2>
-          <span class="divider"></span>
-        </div>
-        <div class="resume-grid">
-          <div class="resume-column">
+          <article class="job">
+            <div>
+              <h3>SDE Intern</h3>
+              <p>Panipat Institute of Engineering and Technology (PIET)</p>
+              <p>June 2026 to present</p>
+            </div>
+            <ul>
+              <li>Build AI-powered web applications that support academic and research projects.</li>
+              <li>Add machine learning and generative AI features with Python, Flask and REST APIs.</li>
+              <li>Design responsive front ends that work well on desktop and mobile.</li>
+              <li>Work with faculty to build, test and deploy applications under version control.</li>
+              <li>Fix bugs, improve performance and write technical documentation for deployed systems.</li>
+            </ul>
+          </article>
+
+          <article class="job">
+            <div>
+              <h3>AI/ML Engineer</h3>
+              <p>LinkedOut</p>
+              <p>September 2025 to February 2026</p>
+            </div>
+            <ul>
+              <li>Collected and cleaned data from <strong><span data-count="300">300</span>+ user profiles</strong> to train an AI recommendation engine.</li>
+              <li>Analyzed datasets of more than <strong><span data-count="50000">50,000</span> records</strong> with Python and SQL.</li>
+              <li>Built and deployed machine learning models using regression and classification.</li>
+              <li>Improved prediction accuracy through hyperparameter tuning and model evaluation.</li>
+            </ul>
+          </article>
+
+          <article class="job">
+            <div>
+              <h3>AI Developer</h3>
+              <p>RiyalVerse Technology Pvt. Ltd.</p>
+              <p>July to August 2025</p>
+            </div>
+            <ul>
+              <li>Collected and prepared data from <strong><span data-count="200">200</span>+ academic books</strong> to train a custom LLM-based question answering model.</li>
+              <li>Developed and tested AI applications using machine learning, NLP and computer vision.</li>
+              <li>Mentored <strong><span data-count="50">50</span>+ students</strong> on AI/ML projects and model optimization.</li>
+              <li>Wrote automation scripts that improved data management efficiency by <strong><span data-count="30">30</span>%</strong>.</li>
+            </ul>
+          </article>
+
+          <div class="earlier">
+            <h3>Earlier experiments</h3>
+            <p><strong>E-waste detection and management.</strong> Computer vision that spots e-waste, captures it and sends the data to a recycling platform. Python, machine learning.</p>
+            <p><strong>AI car racing simulation.</strong> A car that teaches itself to drive with reinforcement learning. Unity, C#, ML-Agents.</p>
+          </div>
+        </section>
+
+        <div class="marquee" aria-hidden="true"><p id="marquee">Machine learning <i></i> Computer vision <i></i> Generative AI <i></i> NLP <i></i> Recommendation systems <i></i> Multi-agent AI <i></i> </p></div>
+
+        <section class="skills" id="skills">
+          <h2 data-lines>What I work with</h2>
+          <p class="intro">Pick a project or a job, and the skills I used there get heavier.</p>
+          <div class="row" id="skill-pick">
+            <button class="btn small" type="button" data-use="robo" aria-pressed="false"><span>ROBO</span></button>
+            <button class="btn small" type="button" data-use="gta" aria-pressed="false"><span>GTA PIET</span></button>
+            <button class="btn small" type="button" data-use="gesture" aria-pressed="false"><span>Gesture to Voice</span></button>
+            <button class="btn small" type="button" data-use="swastik" aria-pressed="false"><span>Swastik Care</span></button>
+            <button class="btn small" type="button" data-use="keys" aria-pressed="false"><span>Air Keyboard</span></button>
+            <button class="btn small" type="button" data-use="interview" aria-pressed="false"><span>Interview Platform</span></button>
+            <button class="btn small" type="button" data-use="piet" aria-pressed="false"><span>PIET</span></button>
+            <button class="btn small" type="button" data-use="linkedout" aria-pressed="false"><span>LinkedOut</span></button>
+            <button class="btn small" type="button" data-use="riyalverse" aria-pressed="false"><span>RiyalVerse</span></button>
+          </div>
+          <dl class="wall" id="wall">
+            <dt>Languages</dt>
+            <dd><span data-in="gta keys piet linkedout">Python</span> <span>C++</span> <span data-in="gta">C#</span> <span data-in="linkedout">SQL</span> <span data-in="robo gesture swastik interview">JavaScript</span> <span data-in="swastik">HTML</span> <span data-in="swastik">CSS</span></dd>
+            <dt>Libraries</dt>
+            <dd><span data-in="keys">OpenCV</span> <span data-in="gesture keys">MediaPipe</span> <span>Pandas</span> <span data-in="keys">NumPy</span> <span>Matplotlib</span> <span>Scikit-learn</span> <span>TensorFlow</span> <span>Keras</span> <span>PyTorch</span> <span>LangGraph</span> <span>AutoGen</span> <span data-in="piet">Flask</span> <span data-in="interview">React</span> <span data-in="robo">Node.js</span> <span data-in="gesture">Firebase</span></dd>
+            <dt>Concepts</dt>
+            <dd><span data-in="piet linkedout riyalverse">Machine learning</span> <span data-in="robo piet riyalverse interview">Artificial intelligence</span> <span data-in="robo piet interview">Generative AI</span> <span data-in="robo riyalverse interview">Large language models</span> <span data-in="riyalverse">NLP</span> <span data-in="gesture keys interview riyalverse">Computer vision</span> <span data-in="linkedout">Recommendation systems</span> <span>Data visualization</span></dd>
+            <dt>Practice</dt>
+            <dd><span data-in="piet">REST API integration</span> <span data-in="linkedout riyalverse">Data preprocessing</span> <span data-in="linkedout">Hyperparameter tuning</span> <span data-in="linkedout">Model evaluation</span></dd>
+            <dt>Tools</dt>
+            <dd><span>VS Code</span> <span>Jupyter Notebook</span> <span data-in="piet">Git</span> <span>GitHub</span> <span data-in="gta">Unity</span></dd>
+          </dl>
+        </section>
+
+        <section class="facts" id="education">
+          <div>
             <h3>Education</h3>
-            <div class="timeline-item">
-              <span class="timeline-dot"></span>
-              <div>
-                <h4>B.Tech in CSE (AI &amp; DS)</h4>
-                <p>Currently Pursuing</p>
-                <p>Key Subjects: AI, Machine Learning, Neural Networks, DSA, DBMS, Data Science</p>
-              </div>
-            </div>
+            <dl>
+              <dt>B.Tech, Computer Science and Engineering</dt>
+              <dd>Specialization in Artificial Intelligence and Data Science. Panipat Institute of Engineering and Technology, 2022 to 2026. 70%</dd>
+              <dt>Class 12</dt>
+              <dd>Nav Durga Senior Secondary School, Jind, 2022. 70%</dd>
+              <dt>Class 10</dt>
+              <dd>Sanskar Bharti High School, Jind, 2020. 83%</dd>
+            </dl>
           </div>
-          <div class="resume-column">
-            <h3>Experience &amp; Involvement</h3>
-            <div class="timeline-item">
-              <span class="timeline-dot"></span>
-              <div>
-                <h4>Department Magazine Contributor</h4>
-                <p>Codecraft</p>
-                <p>Contributed articles highlighting AI innovations and student projects.</p>
-              </div>
-            </div>
-            <div class="timeline-item">
-              <span class="timeline-dot"></span>
-              <div>
-                <h4>Hands-on AI Projects</h4>
-                <p>Academic &amp; Self-driven</p>
-                <p>End-to-end development, documentation, and presentations for AI solutions.</p>
-              </div>
-            </div>
-          </div>
-          <div class="resume-column">
+          <div>
             <h3>Certifications</h3>
-            <div class="timeline-item">
-              <span class="timeline-dot"></span>
-              <div>
-                <h4>Python Programming</h4>
-                <p>Infosys</p>
-              </div>
+            <dl>
+              <dt>Artificial Intelligence Essentials</dt><dd>Infosys Springboard</dd>
+              <dt>Python Programming</dt><dd>Infosys Springboard</dd>
+              <dt>AR/VR Technology</dt><dd>RiyalVerse Technology Pvt. Ltd.</dd>
+              <dt>Codex 2.0 hackathon</dt><dd>Hackingly</dd>
+            </dl>
+          </div>
+          <div>
+            <h3>Leading and working with people</h3>
+            <dl>
+              <dt>Edu Leader 4.0 Summit</dt><dd>Coordinator</dd>
+              <dt>College events, PIET</dt><dd>Coordinator</dd>
+              <dt>Codecraft, department magazine</dt><dd>Contributor</dd>
+              <dt>Soft skills</dt><dd>Communication, client interaction, technical support, problem solving, teamwork and time management</dd>
+            </dl>
+          </div>
+        </section>
+
+        <section class="resume" id="resume">
+          <div>
+            <h2 data-lines>My resume</h2>
+            <p class="intro">Two pages with the same facts, ready to share with your team.</p>
+            <div class="row">
+              <a class="btn solid" href="assets/Ishu_Kumar_Resume.pdf" download data-magnet><span>Download resume</span></a>
+              <a class="btn" href="assets/Ishu_Kumar_Resume.pdf" target="_blank" rel="noopener" data-magnet><span>Open the PDF</span></a>
             </div>
-            <div class="timeline-item">
-              <span class="timeline-dot"></span>
-              <div>
-                <h4>Artificial Intelligence</h4>
-                <p>Infosys</p>
-              </div>
-            </div>
-            <a
-              class="btn tertiary resume-download"
-              href="https://drive.google.com/file/d/1hTtouiZGopwVMu9b9WQ0GcgZJLWZLrm5/view?usp=sharing"
-              target="_blank"
-              rel="noreferrer"
-            >
-              Download Full Resume
-            </a>
           </div>
-        </div>
-      </section>
+          <a class="sheets" id="sheets" href="assets/Ishu_Kumar_Resume.pdf" target="_blank" rel="noopener" aria-label="Open the resume PDF">
+            <img src="assets/img/resume-2.webp" alt="Resume, page 2" width="900" height="1165" loading="lazy" />
+            <img src="assets/img/resume-1.webp" alt="Resume, page 1" width="900" height="1165" loading="lazy" />
+          </a>
+        </section>
+      </div>
 
-      <section class="section objective">
-        <div class="section-heading">
-          <h2>Career Objective</h2>
-          <span class="divider"></span>
-        </div>
-        <p class="objective-text">
-          To secure a role or internship in Artificial Intelligence, Data Science, or Software Development where I can apply my technical skills, gain industry exposure, and contribute to innovative, impactful solutions.
-        </p>
-      </section>
-
-      <section id="quote" class="section quote">
-        <div class="section-heading">
-          <h2>Random Dev Quote</h2>
-          <span class="divider"></span>
-        </div>
-        <blockquote class="quote-card">
-          <p id="quote-text">Loading inspiration...</p>
-          <cite id="quote-author"></cite>
-          <button class="btn tertiary" type="button" id="quote-refresh">New Quote</button>
-        </blockquote>
-      </section>
-
-      <section id="contact" class="section contact">
-        <div class="section-heading">
-          <h2>Get in Touch</h2>
-          <span class="divider"></span>
-        </div>
-        <div class="contact-grid">
-          <div class="contact-card">
-            <i class="fas fa-envelope"></i>
-            <h3>Email</h3>
-            <a href="mailto:your-iamishusaini@gmail.com">your-iamishusaini@gmail.com</a>
-          </div>
-          <div class="contact-card">
-            <i class="fab fa-github"></i>
-            <h3>GitHub</h3>
-            <a href="https://github.com/Ishu-kr" target="_blank" rel="noreferrer">github.com/Ishu-kr</a>
-          </div>
-          <div class="contact-card">
-            <i class="fab fa-linkedin"></i>
-            <h3>LinkedIn</h3>
-            <a href="https://www.linkedin.com/in/ishu-saini-b11928363/" target="_blank" rel="noreferrer">
-              linkedin.com/in/ishu-saini-b11928363/
-            </a>
-          </div>
-          <div class="contact-card">
-            <i class="fas fa-location-dot"></i>
-            <h3>Location</h3>
-            <p>India</p>
+      <!-- ============ Contact ============ -->
+      <section class="contact" id="contact" data-scene="wave">
+        <div class="slot"></div>
+        <div class="contact-copy">
+          <h2 data-lines>Say hello</h2>
+          <p class="intro">Have a role, a project or an idea? Email is the quickest way to reach me.</p>
+          <a class="mail" href="mailto:iamishusaini@gmail.com">iamishusaini<wbr />@gmail.com</a>
+          <div class="row">
+            <button class="btn solid" type="button" id="copy-mail" data-magnet><span>Copy email</span></button>
+            <a class="btn" href="https://www.linkedin.com/in/ishu-saini-b11928363/" target="_blank" rel="noopener" data-magnet><span>LinkedIn</span></a>
+            <a class="btn" href="https://github.com/Ishu-kr" target="_blank" rel="noopener" data-magnet><span>GitHub</span></a>
           </div>
         </div>
+        <footer>
+          <p>© <span id="year">2026</span> Ishu Kumar, Jind, Haryana, India</p>
+          <button class="plain" type="button" id="motion" aria-pressed="false">Pause motion</button>
+        </footer>
       </section>
     </main>
 
-    <footer class="site-footer">
-      <p>© <span id="current-year"></span> Ishu Saini</p>
-    </footer>
+    <!-- ============ Camera mode ============ -->
+    <div class="cam" id="cam" role="region" aria-label="Hand control" hidden>
+      <div class="cam-view"><video id="cam-video" playsinline muted></video><canvas id="cam-draw" width="320" height="240"></canvas></div>
+      <p id="cam-note" aria-live="polite"></p>
+      <button class="btn small" type="button" id="cam-stop"><span>Turn camera off</span></button>
+    </div>
+    <div class="cursor" id="cursor" aria-hidden="true"></div>
 
-    <script src="script.js"></script>
+    <!-- ============ Chatbot ============ -->
+    <button class="bot-button" id="bot-button" type="button" aria-expanded="false" aria-controls="bot">
+      <span class="bot-face" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><span class="bot-label">Ask Robo</span>
+    </button>
+    <section class="bot" id="bot" data-lenis-prevent role="dialog" aria-label="Chat with Robo about Ishu" hidden>
+      <header>
+        <div><strong>Robo</strong><span>Ask about Ishu, in English or Hinglish</span></div>
+        <button class="plain" type="button" id="bot-sound" aria-pressed="false">Voice off</button>
+        <button class="plain" type="button" id="bot-close">Close</button>
+      </header>
+      <div class="bot-log" id="bot-log" role="log" aria-live="polite" tabindex="0"></div>
+      <div class="bot-chips" id="bot-chips"></div>
+      <form id="bot-form">
+        <label class="sr" for="bot-input">Your question</label>
+        <input id="bot-input" type="text" maxlength="200" autocomplete="off" placeholder="Ask about Ishu…" />
+        <button class="btn small" type="button" id="bot-mic" hidden><span>Speak</span></button>
+        <button class="btn small solid" type="submit"><span>Send</span></button>
+      </form>
+    </section>
+
+    <noscript><style>.slot,.cam,.bot-button,.try,[data-camera],#motion,.phase{display:none!important}</style></noscript>
+    <script src="vendor/three.custom.min.js" defer></script>
+    <script src="vendor/gsap.min.js" defer></script>
+    <script src="vendor/ScrollTrigger.min.js" defer></script>
+    <script src="vendor/SplitText.min.js" defer></script>
+    <script src="vendor/lenis.min.js" defer></script>
+    <script src="js/models.js" defer></script>
+    <script src="js/hand.js" defer></script>
+    <script src="js/stage.js" defer></script>
+    <script src="js/robo.js" defer></script>
+    <script src="script.js" defer></script>
   </body>
 </html>
