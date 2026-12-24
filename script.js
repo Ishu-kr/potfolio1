@@ -377,15 +377,15 @@
   /* ---------- 50,000 records ---------- */
 
   const phases = $$('.phase span');
+  const phase = (n) => phases.forEach((el, i) => el.classList.toggle('on', i === n));
+  // One screen tall. The dots tidy themselves up by themselves, so nobody has to scroll through it.
+  const tidy = gsap.timeline({ paused: true, onUpdate: () => Stage.wake(1500) })
+    .to(S, { records: 1, duration: 1.1, ease: 'power2.inOut' }, 0.35).call(phase, [1], 0.8)
+    .to(S, { records: 2, duration: 1.1, ease: 'power2.inOut' }, 1.95).call(phase, [2], 2.4);
   ScrollTrigger.create({
-    trigger: '#records', start: 'top top', end: 'bottom bottom',
-    onUpdate: (t) => {
-      const p = t.progress, a = clamp((p - 0.08) / 0.34, 0, 1), b = clamp((p - 0.54) / 0.34, 0, 1);
-      S.records = a + b;
-      const now = b > 0.35 ? 2 : a > 0.35 ? 1 : 0;
-      phases.forEach((el, i) => el.classList.toggle('on', i === now));
-      Stage.wake(1500);
-    },
+    trigger: '#records', start: 'top 60%', end: 'bottom top',
+    onEnter: () => { if (calm()) { tidy.progress(1); phase(2); } else tidy.play(); },
+    onLeaveBack: () => { tidy.pause(0); phase(0); },
   });
 
   /* ---------- months chart ---------- */

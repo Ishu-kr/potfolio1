@@ -186,9 +186,10 @@ h3 { font-size: 28px; line-height: 1.12; font-weight: 700; font-stretch: 108%; l
 .talk .score { font-weight: 400; font-size: 17px; color: var(--soft); }
 
 /* ---------- 50,000 records ---------- */
-.records { position: relative; height: 270vh; }
-.records-pin { position: sticky; z-index: 2; top: 0; height: 100vh; height: 100svh; display: flex; align-items: flex-end; padding: 0 var(--gut) clamp(24px, 6vh, 64px); }
-.records-copy { position: relative; z-index: 2; max-width: 720px; margin-left: calc(var(--gut) * -1); padding: 34px 90px 10px var(--gut); background: linear-gradient(90deg, var(--night) 84%, transparent); display: grid; gap: 18px; }
+.records { position: relative; }
+.records-pin { position: relative; z-index: 2; height: 100vh; height: 100svh; min-height: 460px; display: flex; align-items: flex-end; padding: 0 var(--gut) clamp(56px, 14vh, 130px); }
+.records-copy { position: relative; z-index: 2; max-width: 720px; margin-left: calc(var(--gut) * -1); padding: 34px 90px 10px var(--gut); display: grid; gap: 18px; }
+.records-copy::before { content: ""; position: absolute; z-index: -1; inset: 40px 80px 30px 0; background: var(--night); box-shadow: 0 0 46px 46px var(--night); } /* soft edge around the words */
 .records h2 { font-size: clamp(40px, 5.4vw, 88px); }
 .phase { display: flex; gap: 28px; font-size: 21px; }
 .phase span { font-variation-settings: "wght" 300, "wdth" 92; color: var(--soft); transition: font-variation-settings 0.35s, color 0.35s; }
